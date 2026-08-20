@@ -1,0 +1,14 @@
+resource_prefix      = "srh"
+resource_group_name  = "rg-self-hosted-runner"
+location             = "eastus"
+vm_size              = "Standard_F4s_v2"
+agent_count          = 5
+pool_name            = "self-hosted-linux"
+project_name         = "heapp-force-push-lab-student42"
+admin_username       = "azadmin"
+
+# Replace with your own values
+ssh_public_key    = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAA... your@email"
+admin_source_ip   = "203.0.113.10/32"
+ado_org_service_url       = "https://dev.azure.com/your-org/"
+ado_personal_access_token = "YOUR_PAT_HERE"
