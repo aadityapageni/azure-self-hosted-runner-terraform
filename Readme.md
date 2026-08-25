@@ -33,3 +33,9 @@ strategy:
 - **PAT scope:** `Agent Pools (Read, Manage)` at organization level. The PAT is embedded in the VM `custom_data` at deploy time.
 - **Rotate the PAT:** the original PAT was exposed (pasted in chat / committed). Regenerate it in Azure DevOps and update `terraform.tfvars`.
 - Each agent shares the VM's CPU/RAM/Docker daemon — jobs are not isolated from each other.
+
+```diff
++ This line will turn green
+- This line will turn red
+! This line will turn orange
+```
